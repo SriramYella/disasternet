@@ -1,0 +1,36 @@
+# Python Virtual Environment
+venv/
+env/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# IDE and Editors
+.vscode/
+.idea/
+
+# Automation temporary logs and reports
+automation_log.txt
+automation_report_*.html
+*.log
+
+# Downloaded training data (re-download with the commands in docs/MODEL_CARD.md; not redistributed)
+data/external/
+data/processed_data.csv
+# Staging folders written by the training scripts (installed copies live in models/ and data/)
+build/
+# Automation logs and generated reports
+logs/
+
+.vercel
+.env*
